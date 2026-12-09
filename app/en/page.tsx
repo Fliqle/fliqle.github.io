@@ -32,9 +32,8 @@ const projects = [
     description: "Worked on Mail's key user scenarios and led a team of designers",
     image: "/projects/mail.png",
     previews: [
-      "/projects/inside/mail/mail-interface.webp",
-      "/projects/inside/mail/mail-speed.webp",
-      "/projects/inside/mail/mail-payments.webp",
+      "/projects/Preview/mail-preview1.webp",
+      "/projects/Preview/mail-preview2.webp",
     ],
   },
   {
@@ -44,9 +43,8 @@ const projects = [
     description: "From a component library to token architecture, processes, and the team that maintains the system.",
     image: "/projects/paradigm.png",
     previews: [
-      "/projects/inside/paradigm/paradigm1.webp",
-      "/projects/inside/paradigm/paradigm4.webp",
-      "/projects/inside/paradigm/paradigm6.webp",
+      "/projects/Preview/paradigm-preview1.webp",
+      "/projects/Preview/paradigm-preview2.webp",
     ],
   },
   {
@@ -56,9 +54,8 @@ const projects = [
     description: "Designed the token architecture and took part in merging Paradigm and VKUI into a shared systemic foundation for VK's products.",
     image: "/projects/vkui.png",
     previews: [
-      "/projects/inside/vkui/vkui1.webp",
-      "/projects/inside/vkui/vkui2.webp",
-      "/projects/inside/vkui/vkui3.webp",
+      "/projects/Preview/vkui-preview1.webp",
+      "/projects/Preview/vkui-preview2.webp",
     ],
   },
   {
@@ -68,9 +65,8 @@ const projects = [
     description: "VK's charity platform. Helped with the rebrand and the migration to the shared design system.",
     image: "/projects/vkdobro.png",
     previews: [
-      "/projects/inside/dobro/vkdobro1.webp",
-      "/projects/inside/dobro/vkdobro3.webp",
-      "/projects/inside/dobro/vkdobro5.webp",
+      "/projects/Preview/dobro-preview1.webp",
+      "/projects/Preview/dobro-preview2.webp",
     ],
   },
   {
@@ -80,9 +76,8 @@ const projects = [
     description: "The largest design competition in Russia.",
     image: "/projects/rdc.png",
     previews: [
-      "/projects/inside/rdc/Slide 4.webp",
-      "/projects/inside/rdc/Slide 5.webp",
-      "/projects/inside/rdc/Slide 6.webp",
+      "/projects/Preview/rdc-preview1.webp",
+      "/projects/Preview/rdc-preview2.webp",
     ],
   },
   {
@@ -92,9 +87,8 @@ const projects = [
     description: "Lectures on interface design fundamentals and Figma practice.",
     image: "/projects/vkeducation.png",
     previews: [
-      "/projects/inside/Education/figma-education.webp",
-      "/projects/inside/Education/DN-109.webp",
-      "/projects/vkeducation.png",
+      "/projects/Preview/edu-preview1.webp",
+      "/projects/Preview/edu-preview2.webp",
     ],
   },
   {
@@ -104,9 +98,8 @@ const projects = [
     description: "Personal project — a browser extension that turns Mail Cloud into a Pinterest-like feed.",
     image: "/projects/cloudizer.png",
     previews: [
-      "/projects/inside/Cloudizer1.webp",
-      "/projects/cloudizer.png",
-      "/projects/inside/Cloudizer1.webp",
+      "/projects/Preview/cloudizer-preview1.webp",
+      "/projects/Preview/cloudizer-preview2.webp",
     ],
   },
   {
@@ -116,9 +109,8 @@ const projects = [
     description: "A joint project with the VKUI team to build a foundational design system.",
     image: "/projects/ladoga.png",
     previews: [
-      "/projects/inside/Ladoga/main.webp",
-      "/projects/inside/Ladoga/button.webp",
-      "/projects/inside/Ladoga/components.webp",
+      "/projects/Preview/ladoga-preview1.webp",
+      "/projects/Preview/ladoga-preview2.webp",
     ],
   },
 ];

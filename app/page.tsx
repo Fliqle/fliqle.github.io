@@ -9,9 +9,8 @@ const projects = [
     description: "Работал над ключевыми пользовательскими сценариями Почты и руководил командой дизайнеров",
     image: "/projects/mail.png",
     previews: [
-      "/projects/inside/mail/mail-interface.webp",
-      "/projects/inside/mail/mail-speed.webp",
-      "/projects/inside/mail/mail-payments.webp",
+      "/projects/Preview/mail-preview1.webp",
+      "/projects/Preview/mail-preview2.webp",
     ],
   },
   {
@@ -21,9 +20,8 @@ const projects = [
     description: "От библиотеки компонентов до архитектуры токенов, процессов и команды, которая поддерживает систему.",
     image: "/projects/paradigm.png",
     previews: [
-      "/projects/inside/paradigm/paradigm1.webp",
-      "/projects/inside/paradigm/paradigm4.webp",
-      "/projects/inside/paradigm/paradigm6.webp",
+      "/projects/Preview/paradigm-preview1.webp",
+      "/projects/Preview/paradigm-preview2.webp",
     ],
   },
   {
@@ -33,9 +31,8 @@ const projects = [
     description: "Спроектировал архитектуру токенов и участвовал в объединении Paradigm и VKUI в общий системный фундамент для продуктов VK.",
     image: "/projects/vkui.png",
     previews: [
-      "/projects/inside/vkui/vkui1.webp",
-      "/projects/inside/vkui/vkui2.webp",
-      "/projects/inside/vkui/vkui3.webp",
+      "/projects/Preview/vkui-preview1.webp",
+      "/projects/Preview/vkui-preview2.webp",
     ],
   },
   {
@@ -45,9 +42,8 @@ const projects = [
     description: "Благотворительный проект VK. Помогал с ребрендингом проекта и переводом на общую дизайн-систему",
     image: "/projects/vkdobro.png",
     previews: [
-      "/projects/inside/dobro/vkdobro1.webp",
-      "/projects/inside/dobro/vkdobro3.webp",
-      "/projects/inside/dobro/vkdobro5.webp",
+      "/projects/Preview/dobro-preview1.webp",
+      "/projects/Preview/dobro-preview2.webp",
     ],
   },
   {
@@ -57,9 +53,8 @@ const projects = [
     description: "Самый масштабный конкурс для дизайнеров в России",
     image: "/projects/rdc.png",
     previews: [
-      "/projects/inside/rdc/Slide 4.webp",
-      "/projects/inside/rdc/Slide 5.webp",
-      "/projects/inside/rdc/Slide 6.webp",
+      "/projects/Preview/rdc-preview1.webp",
+      "/projects/Preview/rdc-preview2.webp",
     ],
   },
   {
@@ -69,9 +64,8 @@ const projects = [
     description: "Лекции по основам дизайна интерфейсов и практика по Figma",
     image: "/projects/vkeducation.png",
     previews: [
-      "/projects/inside/Education/figma-education.webp",
-      "/projects/inside/Education/DN-109.webp",
-      "/projects/vkeducation.png",
+      "/projects/Preview/edu-preview1.webp",
+      "/projects/Preview/edu-preview2.webp",
     ],
   },
   {
@@ -81,9 +75,8 @@ const projects = [
     description: "Личный проект — приложение для браузера, которое делает из Облака Mail аналог Pinterest",
     image: "/projects/cloudizer.png",
     previews: [
-      "/projects/inside/Cloudizer1.webp",
-      "/projects/cloudizer.png",
-      "/projects/inside/Cloudizer1.webp",
+      "/projects/Preview/cloudizer-preview1.webp",
+      "/projects/Preview/cloudizer-preview2.webp",
     ],
   },
   {
@@ -93,9 +86,8 @@ const projects = [
     description: "Совместный проект с командой VKUI по созданию базовой дизайн-системы",
     image: "/projects/ladoga.png",
     previews: [
-      "/projects/inside/Ladoga/main.webp",
-      "/projects/inside/Ladoga/button.webp",
-      "/projects/inside/Ladoga/components.webp",
+      "/projects/Preview/ladoga-preview1.webp",
+      "/projects/Preview/ladoga-preview2.webp",
     ],
   },
 ];

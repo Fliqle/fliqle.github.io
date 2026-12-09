@@ -20,6 +20,10 @@
 # production
 /build
 
+# local source images for generated project previews
+/Preview/
+/app/projects/Preview/
+
 # misc
 .DS_Store
 *.pem
