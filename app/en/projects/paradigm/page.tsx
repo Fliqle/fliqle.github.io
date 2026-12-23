@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 export default function ParadigmProject() {
   return (
-    <main className="mx-auto max-w-[692px] px-6 antialiased mt-12">
+    <main className="project-page mx-auto max-w-[692px] px-6 antialiased mt-12">
       <ArticleNav
         sections={[
           { id: "2019-2021", label: "2019–2021: laying the foundation and migrating to Figma" },
@@ -64,7 +64,7 @@ export default function ParadigmProject() {
         </p>
       </div>
 
-      <div className="text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
+      <div className="project-copy text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
         <p className="mb-6">
           Over six years working on the Paradigm design system, my role moved from lead designer to head of the direction. I started by migrating our system libraries to Figma and hand-crafting basic UI elements, then built the VKUI token architecture for the whole company, focused on launching the mobile design system, and over the last two years gradually shifted toward working with the team, strategy, and process automation.
         </p>

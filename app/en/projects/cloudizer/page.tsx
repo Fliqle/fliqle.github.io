@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function CloudizerProject() {
   return (
-    <main className="mx-auto max-w-[692px] px-6 antialiased mt-12">
+    <main className="project-page mx-auto max-w-[692px] px-6 antialiased mt-12">
       <ArticleNav
         sections={[
           { id: "dev-process", label: "Development process" },
@@ -39,7 +39,7 @@ export default function CloudizerProject() {
         </p>
       </div>
 
-      <div className="text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
+      <div className="project-copy text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
         <p>
           I used to actively rely on a similar extension for Yandex Disk and built up a large
           collection of references there. When I needed the same kind of tool for Mail Cloud, I

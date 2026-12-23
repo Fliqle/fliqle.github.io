@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Experience — Valera Sirotkin",
+  title: "Work experience — Valera Sirotkin",
   description:
     "Valera Sirotkin's work experience: VK, Mail.ru Group and Tensor — design systems, product and systemic design.",
 };
@@ -10,11 +10,13 @@ export const metadata: Metadata = {
 export default function About() {
   return (
     <main className="mx-auto max-w-[692px] px-6 antialiased mt-12">
-      <h1 className="sr-only">Experience</h1>
+      <h1 className="editorial-page-title mb-8">
+        Work experience
+      </h1>
 
       <article className="md:flex">
         {/* Date */}
-        <p className="min-w-[120px] mt-2 text-sm text-gray-500 dark:text-gray-400">2025 – present</p>
+        <p className="min-w-[120px] mt-2 text-sm text-gray-500 dark:text-gray-400">2025–2026</p>
 
         {/* Content */}
         <div className="relative pl-0 sm:pl-10">
@@ -22,7 +24,7 @@ export default function About() {
           <div className="w-2 h-2 bg-gray-400 rounded-full absolute left-[-4px] top-4 hidden sm:block"></div>
 
           {/* Title */}
-          <h2 className="text-lg sm:text-2xl font-medium mb-2 mt-2 sm:mt-0">
+          <h2 className="editorial-section-title mb-2 mt-2 sm:mt-0">
             VK
           </h2>
 
@@ -65,7 +67,7 @@ export default function About() {
           <div className="w-2 h-2 bg-gray-400 rounded-full absolute left-[-4px] top-4  hidden sm:block"></div>
 
           {/* Title */}
-          <h2 className="text-lg sm:text-2xl font-medium mb-2 mt-2 sm:mt-0">
+          <h2 className="editorial-section-title mb-2 mt-2 sm:mt-0">
             VK
           </h2>
 
@@ -107,7 +109,7 @@ export default function About() {
           <div className="w-2 h-2 bg-gray-400 rounded-full absolute left-[-4px] top-4  hidden sm:block"></div>
 
           {/* Title */}
-          <h2 className="text-lg sm:text-2xl font-medium mb-2 mt-2 sm:mt-0">
+          <h2 className="editorial-section-title mb-2 mt-2 sm:mt-0">
             Mail.ru Group
           </h2>
 
@@ -151,7 +153,7 @@ export default function About() {
           <div className="w-2 h-2 bg-gray-400 rounded-full absolute left-[-4px] top-4 hidden sm:block"></div>
 
           {/* Title */}
-          <h2 className="text-lg sm:text-2xl font-medium mb-2 mt-2 sm:mt-0">
+          <h2 className="editorial-section-title mb-2 mt-2 sm:mt-0">
             Tensor
           </h2>
 

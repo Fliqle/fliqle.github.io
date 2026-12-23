@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 
 export default function MailProject() {
   return (
-    <main className="mx-auto max-w-[692px] px-6 antialiased mt-12">
+    <main className="project-page mx-auto max-w-[692px] px-6 antialiased mt-12">
       <ArticleNav
         sections={[
           { id: "2019-2021", label: "2019–2021: working on the product" },
@@ -53,7 +53,7 @@ export default function MailProject() {
         </p>
       </div>
 
-      <div className="text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
+      <div className="project-copy text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
         <h2 id="2019-2021" className="font-medium mb-1 mt-10">2019–2021: working on the product</h2>
 
         <h3 id="portal-nav" className="font-medium mb-1 mt-6">Portal navigation</h3>

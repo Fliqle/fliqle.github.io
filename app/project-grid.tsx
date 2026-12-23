@@ -66,11 +66,7 @@ export function ProjectGrid({ projects }: { projects: Project[] }) {
                 const style = {
                   "--preview-start-x": `${direction * 20}px`,
                   "--preview-x": `${direction * 46}px`,
-                  "--preview-overshoot-x": `${direction * 50}px`,
-                  "--preview-settle-x": `${direction * 45}px`,
                   "--preview-rotation": `${direction * 7}deg`,
-                  "--preview-overshoot-rotation": `${direction * 7.7}deg`,
-                  "--preview-settle-rotation": `${direction * 6.8}deg`,
                 } as CSSProperties;
 
                 return (

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 export default function VkEducationProject() {
   return (
-    <main className="mx-auto max-w-[692px] px-6 antialiased mt-12">
+    <main className="project-page mx-auto max-w-[692px] px-6 antialiased mt-12">
       <ArticleNav
         sections={[
           { id: "task", label: "Задача" },
@@ -38,7 +38,7 @@ export default function VkEducationProject() {
         </p>
       </div>
 
-      <div className="text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
+      <div className="project-copy text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
         <p className="mb-6">
           Уже пять лет я читаю лекции и провожу практические семинары по дизайну для студентов Технопарка — образовательной программы для студентов МГТУ им. Н. Э. Баумана.
         </p>

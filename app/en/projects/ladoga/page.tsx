@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 export default function LadogaProject() {
   return (
-    <main className="mx-auto max-w-[692px] px-6 antialiased mt-12">
+    <main className="project-page mx-auto max-w-[692px] px-6 antialiased mt-12">
       <Link
         href="/en"
         className="inline-flex h-[22px] items-center rounded-full border border-gray-300 px-2 text-xs text-gray-500 no-underline hover:bg-gray-100 dark:border-gray-700 dark:text-gray-400 dark:hover:bg-neutral-800"
@@ -34,7 +34,7 @@ export default function LadogaProject() {
         </p>
       </div>
 
-      <div className="text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
+      <div className="project-copy text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
         <p className="mb-6">
           A lightweight headless foundation for quickly building your own design systems for new
           and internal products.

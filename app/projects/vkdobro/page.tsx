@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 
 export default function VkDobroProject() {
   return (
-    <main className="mx-auto max-w-[692px] px-6 antialiased mt-12">
+    <main className="project-page mx-auto max-w-[692px] px-6 antialiased mt-12">
       <ArticleNav
         sections={[
           { id: "ecosystem-web", label: "Экосистема и веб-платформа" },
@@ -42,7 +42,7 @@ export default function VkDobroProject() {
         </p>
       </div>
 
-      <div className="text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
+      <div className="project-copy text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
       <p className="mb-6">
           VK Добро (ранее — Добро Mail) — крупный социальный сервис и платформа для благотворительности внутри экосистемы VK. Мое подключение к проекту произошло в период кризисного менеджмента, когда продуктовая команда осталась без дизайнеров прямо в момент масштабного ребрендинга.
       </p>

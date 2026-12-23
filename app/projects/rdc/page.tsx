@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 
 export default function RdcProject() {
   return (
-    <main className="mx-auto max-w-[692px] px-6 antialiased mt-12">
+    <main className="project-page mx-auto max-w-[692px] px-6 antialiased mt-12">
       <ArticleNav
         sections={[
           { id: "what-i-did", label: "Что я делал" },
@@ -46,7 +46,7 @@ export default function RdcProject() {
           Russian Design Cup — конкурс для дизайнеров, который существует уже 15 лет. Я помогаю организовывать его с 2020 года.
         </p>
       </div>
-      <div className="text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
+      <div className="project-copy text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
       <p className="mb-6">
         За это время моя роль сильно изменилась: от PR и рассылок до полноценной организации конкурса. Последние годы вместе с Пашей Карповым мы были основными драйверами RDC внутри VK и отвечали за проведение конкурса от идеи и бюджета до жюри, платформы, коммуникаций и финала.
       </p>

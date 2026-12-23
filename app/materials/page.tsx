@@ -56,14 +56,14 @@ export default function Materials() {
       >
         На главную
       </Link>
-      <h1 className="text-2xl font-medium">Публикации</h1>
+      <h1 className="editorial-page-title">Публикации</h1>
       <p className="mt-2 text-gray-500 dark:text-gray-400">
         Статьи и выступления о продуктовом дизайне, дизайн-системах и новых инструментах.
       </p>
 
-      <section className="mt-6">
-        <h2 className="font-medium">Статьи</h2>
-        <div className="mt-3">
+      <section className="materials-section">
+        <h3 className="editorial-section-title">Статьи</h3>
+        <div>
           <a
             href="https://vc.ru/design/3239654-podgotovka-dizajn-sistemy-k-rabote-s-ii-agentami"
             target="_blank"
@@ -79,9 +79,9 @@ export default function Materials() {
         </div>
       </section>
 
-      <section className="mt-6">
-        <h2 className="font-medium">Выступления</h2>
-        <div className="mt-3 space-y-2">
+      <section className="materials-section">
+        <h3 className="editorial-section-title">Выступления</h3>
+        <div className="space-y-2">
           {talks.map((talk) => (
             <a
               key={talk.href}

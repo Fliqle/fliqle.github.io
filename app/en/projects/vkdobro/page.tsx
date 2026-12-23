@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 
 export default function VkDobroProject() {
   return (
-    <main className="mx-auto max-w-[692px] px-6 antialiased mt-12">
+    <main className="project-page mx-auto max-w-[692px] px-6 antialiased mt-12">
       <ArticleNav
         sections={[
           { id: "ecosystem-web", label: "Ecosystem and web platform" },
@@ -42,7 +42,7 @@ export default function VkDobroProject() {
         </p>
       </div>
 
-      <div className="text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
+      <div className="project-copy text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
       <p className="mb-6">
           VK Dobro (formerly Dobro Mail) is a major social service and charity platform within the VK ecosystem. I joined the project during a period of crisis management, when the product team was left without designers right in the middle of a large-scale rebrand.
       </p>

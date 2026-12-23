@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Опыт — Валера Сироткин",
+  title: "Опыт работы — Валера Сироткин",
   description:
     "Опыт работы Валеры Сироткина: VK, Mail.ru Group и компания «Тензор» — дизайн-системы, продуктовый и системный дизайн.",
 };
@@ -17,11 +17,13 @@ export default function About() {
       >
         На главную
       </Link>
-      <h1 className="sr-only">Опыт</h1>
+      <h1 className="editorial-page-title mb-8">
+        Опыт работы
+      </h1>
 
       <article className="md:flex">
         {/* Дата слева */}
-        <p className="min-w-[120px] mt-2 text-sm text-gray-500 dark:text-gray-400">2025 – сейчас</p>
+        <p className="min-w-[120px] mt-2 text-sm text-gray-500 dark:text-gray-400">2025–2026</p>
 
         {/* Контент справа */}
         <div className="relative pl-0 sm:pl-10">
@@ -29,7 +31,7 @@ export default function About() {
           <div className="w-2 h-2 bg-gray-400 rounded-full absolute left-[-4px] top-4 hidden sm:block"></div>
 
           {/* Заголовок */}
-          <h2 className="text-lg sm:text-2xl font-medium mb-2 mt-2 sm:mt-0">
+          <h2 className="editorial-section-title mb-2 mt-2 sm:mt-0">
             VK
           </h2>
 
@@ -72,7 +74,7 @@ export default function About() {
           <div className="w-2 h-2 bg-gray-400 rounded-full absolute left-[-4px] top-4  hidden sm:block"></div>
 
           {/* Заголовок */}
-          <h2 className="text-lg sm:text-2xl font-medium mb-2 mt-2 sm:mt-0">
+          <h2 className="editorial-section-title mb-2 mt-2 sm:mt-0">
             VK
           </h2>
 
@@ -114,7 +116,7 @@ export default function About() {
           <div className="w-2 h-2 bg-gray-400 rounded-full absolute left-[-4px] top-4  hidden sm:block"></div>
 
           {/* Заголовок */}
-          <h2 className="text-lg sm:text-2xl font-medium mb-2 mt-2 sm:mt-0">
+          <h2 className="editorial-section-title mb-2 mt-2 sm:mt-0">
             Mail.ru Group
           </h2>
 
@@ -158,7 +160,7 @@ export default function About() {
           <div className="w-2 h-2 bg-gray-400 rounded-full absolute left-[-4px] top-4 hidden sm:block"></div>
 
           {/* Заголовок */}
-          <h2 className="text-lg sm:text-2xl font-medium mb-2 mt-2 sm:mt-0">
+          <h2 className="editorial-section-title mb-2 mt-2 sm:mt-0">
             Компания «Тензор»
           </h2>
 

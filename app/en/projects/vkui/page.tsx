@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 
 export default function VkuiProject() {
   return (
-    <main className="mx-auto max-w-[692px] px-6 antialiased mt-12">
+    <main className="project-page mx-auto max-w-[692px] px-6 antialiased mt-12">
       <ArticleNav
         sections={[
           { id: "context-merge", label: "Context and the push to merge" },
@@ -52,7 +52,7 @@ export default function VkuiProject() {
         </p>
       </div>
 
-      <div className="text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
+      <div className="project-copy text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
 
         <h2 id="context-merge" className="font-medium mb-1 mt-10">Context and the push to merge</h2>
         <p className="mb-6">

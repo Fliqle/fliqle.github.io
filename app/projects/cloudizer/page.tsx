@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function CloudizerProject() {
   return (
-    <main className="mx-auto max-w-[692px] px-6 antialiased mt-12">
+    <main className="project-page mx-auto max-w-[692px] px-6 antialiased mt-12">
       <ArticleNav
         sections={[
           { id: "dev-process", label: "Процесс разработки" },
@@ -36,7 +36,7 @@ export default function CloudizerProject() {
         </p>
       </div>
 
-      <div className="text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
+      <div className="project-copy text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
         <p>
           Раньше я активно пользовался похожим расширением для Яндекс Диска и собрал большую коллекцию референсов. Когда мне потребовался аналогичный инструмент для Облака Mail, я решил создать его самостоятельно с помощью AI-инструментов.
         </p>

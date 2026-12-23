@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 export default function ParadigmProject() {
   return (
-    <main className="mx-auto max-w-[692px] px-6 antialiased mt-12">
+    <main className="project-page mx-auto max-w-[692px] px-6 antialiased mt-12">
       <ArticleNav
         sections={[
           { id: "2019-2021", label: "2019–2021: фундамент системы и миграция в Figma" },
@@ -66,7 +66,7 @@ export default function ParadigmProject() {
         </p>
       </div>
 
-      <div className="text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
+      <div className="project-copy text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
         <p className="mb-6">
           За шесть лет работы над дизайн-системой Paradigm моя роль прошла путь от ведущего дизайнера до руководителя направления. Я начинал с перевода системных библиотек в Figma и ручного проектирования базовых UI-элементов, затем создал архитектуру токенов VKUI для всей компании, сфокусировался на запуске мобильной дизайн-системы, а в последние два года постепенно перешёл к работе с командой, стратегии и автоматизации процессов.
         </p>

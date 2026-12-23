@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 
 export default function RdcProject() {
   return (
-    <main className="mx-auto max-w-[692px] px-6 antialiased mt-12">
+    <main className="project-page mx-auto max-w-[692px] px-6 antialiased mt-12">
       <ArticleNav
         sections={[
           { id: "what-i-did", label: "What I did" },
@@ -47,7 +47,7 @@ export default function RdcProject() {
           I&apos;ve been helping organize it since 2020.
         </p>
       </div>
-      <div className="text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
+      <div className="project-copy text-gray-700 dark:text-gray-300 space-y-2 mb-48 leading-relaxed">
       <p className="mb-6">
         Over the years my role changed a lot: from PR and email campaigns to running the competition end to end. In recent years, together with Pasha Karpov, we were the main drivers of RDC inside VK, responsible for everything from the concept and budget to the jury, platform, communications, and the final.
       </p>
