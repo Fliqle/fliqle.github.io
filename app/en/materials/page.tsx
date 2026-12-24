@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { ButtonS } from "@/app/components/button-s";
 import { getPublications } from "@/app/content/publications";
 
 const itemClass =
@@ -15,12 +15,9 @@ export default function Materials() {
 
   return (
     <main className="mx-auto mt-12 max-w-[692px] px-6 pb-12 antialiased">
-      <Link
-        href="/en"
-        className="mb-12 inline-flex h-[22px] items-center rounded-full border border-gray-300 px-2 text-xs text-gray-500 no-underline hover:bg-gray-100 dark:border-gray-700 dark:text-gray-400 dark:hover:bg-neutral-800"
-      >
+      <ButtonS href="/en" className="mb-12">
         Home
-      </Link>
+      </ButtonS>
       <h1 className="editorial-page-title">Publications</h1>
       <p className="mt-2 text-gray-500 dark:text-gray-400">
         Articles and talks about product design, design systems, and emerging tools.
