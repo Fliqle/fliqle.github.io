@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import { ZoomableImage } from "@/app/zoomable-image";
+import vkBanner from "@/public/VK.png";
+import mailBanner from "@/public/Mail.png";
+import tensorBanner from "@/public/Tensor.png";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -42,11 +45,9 @@ export default function About() {
             </p>
           </div>
 
-          <Image
-            src="/VK.png"
+          <ZoomableImage
+            src={vkBanner}
             alt="VK banner"
-            width={968}
-            height={512}
             sizes="(max-width: 692px) 100vw, 692px"
             className="rounded-xl mt-3 mb-3 w-full h-auto"
           />
@@ -85,11 +86,9 @@ export default function About() {
             </p>
           </div>
 
-          <Image
-            src="/VK.png"
+          <ZoomableImage
+            src={vkBanner}
             alt="VK banner"
-            width={968}
-            height={512}
             sizes="(max-width: 692px) 100vw, 692px"
             className="rounded-xl mt-3 mb-3 w-full h-auto"
           />
@@ -127,11 +126,9 @@ export default function About() {
             </p>
           </div>
 
-          <Image
-            src="/Mail.png"
+          <ZoomableImage
+            src={mailBanner}
             alt="Mail.ru Group banner"
-            width={968}
-            height={512}
             sizes="(max-width: 692px) 100vw, 692px"
             className="rounded-xl mt-3 mb-3 w-full h-auto"
           />
@@ -171,11 +168,9 @@ export default function About() {
             </p>
           </div>
 
-          <Image
-            src="/Tensor.png"
+          <ZoomableImage
+            src={tensorBanner}
             alt="Tensor banner"
-            width={968}
-            height={512}
             sizes="(max-width: 692px) 100vw, 692px"
             className="rounded-xl mt-3 mb-3 w-full h-auto"
           />
