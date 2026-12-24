@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
+    "check:content": "node scripts/check-content.js",
     "convert:previews": "node scripts/convert-previews.js",
     "start": "next start",
     "lint": "next lint"
