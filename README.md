@@ -10,6 +10,8 @@ This repo also doubles as a personal sandbox: a place to learn and play with cod
 
 ## Structure
 
+Start with [AGENTS.md](AGENTS.md) for the project map and verification commands. See [content workflows](docs/content-workflows.md) for targeted updates to projects, publications, and assets.
+
 - `app/page.tsx`, `app/en/page.tsx` — home page (Russian and English versions)
 - `app/about/page.tsx` — work experience page
 - `app/projects/` — individual case study pages
