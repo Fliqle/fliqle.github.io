@@ -8,7 +8,7 @@
 | --- | --- |
 | Главная и каталог проектов | `app/page.tsx`, `app/en/page.tsx`; каталог RU/EN в `app/content/projects.ts`; карточки и hover-превью в `app/project-grid.tsx` |
 | Опыт работы и публикации | `app/{about,materials}/page.tsx` и соответствующие страницы в `app/en/`; данные в `app/content/experience.ts` и `app/content/publications.ts` |
-| Кейс проекта | `app/projects/<slug>/page.tsx`, `app/en/projects/<slug>/page.tsx` |
+| Кейс проекта | Контент RU/EN в `app/content/cases/<slug>.tsx`; общий шаблон в `app/project-case.tsx`; маршруты в `app/projects/` и `app/en/projects/` |
 | Шапка, навигация, CV | `app/site-header.tsx`, эффект ссылки в `app/plucked-link.tsx`, PDF в `public/` |
 | Общий layout, метаданные, аналитика | `app/layout.tsx`, `app/yandex-metrika.tsx` |
 | Дизайн-токены, Geist, темы, типографика | `app/globals.css` (`:root`, `@theme`, `prefers-color-scheme`); шрифты в `public/fonts/` |
