@@ -6,9 +6,13 @@ import { ZoomableImage } from "@/app/zoomable-image";
 import { ProjectLinks } from "@/app/project-links";
 import mailBanner from "../../../public/Mail.png";
 import productImage from "../../../public/projects/inside/mail/mail-case-product.webp";
+import productFullSize from "../../../public/projects/inside/mail/mail-case-product-full.webp";
 import systemsImage from "../../../public/projects/inside/mail/mail-case-systems.webp";
+import systemsFullSize from "../../../public/projects/inside/mail/mail-case-systems-full.webp";
 import startPageImage from "../../../public/projects/inside/mail/mail-case-start-page.webp";
+import startPageFullSize from "../../../public/projects/inside/mail/mail-case-start-page-full.webp";
 import webNavigationImage from "../../../public/projects/inside/mail/mail-case-web-navigation.webp";
+import webNavigationFullSize from "../../../public/projects/inside/mail/mail-case-web-navigation-full.webp";
 
 export const metadata: Metadata = {
   title: "Почта Mail — Валера Сироткин",
@@ -74,6 +78,7 @@ export default function MailProject() {
 
         <ZoomableImage
           src={productImage}
+          fullSizeSrc={productFullSize}
           alt="Портальная навигация и раздел «Оплаты»"
           sizes="(max-width: 692px) 100vw, 692px"
           className="rounded-xl mt-3 mb-12 w-full h-auto"
@@ -115,6 +120,7 @@ export default function MailProject() {
 
         <ZoomableImage
           src={systemsImage}
+          fullSizeSrc={systemsFullSize}
           alt="Материалы о системной работе над продуктами Mail"
           sizes="(max-width: 692px) 100vw, 692px"
           className="rounded-xl mt-3 mb-12 w-full h-auto"
@@ -171,6 +177,7 @@ export default function MailProject() {
 
         <ZoomableImage
           src={startPageImage}
+          fullSizeSrc={startPageFullSize}
           alt="Новая стартовая страница Почты Mail с виджетами"
           sizes="(max-width: 692px) 100vw, 692px"
           className="rounded-xl mt-3 mb-12 w-full h-auto"
@@ -192,6 +199,7 @@ export default function MailProject() {
 
         <ZoomableImage
           src={webNavigationImage}
+          fullSizeSrc={webNavigationFullSize}
           alt="Единая веб-навигация сервисов Mail"
           sizes="(max-width: 692px) 100vw, 692px"
           className="rounded-xl mt-3 mb-12 w-full h-auto"

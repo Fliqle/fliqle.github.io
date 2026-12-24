@@ -3,7 +3,11 @@
 import Image, { type ImageProps } from "next/image";
 import { useState } from "react";
 
-export function ZoomableImage({ className, ...props }: ImageProps) {
+export function ZoomableImage({
+  className,
+  fullSizeSrc,
+  ...props
+}: ImageProps & { fullSizeSrc?: ImageProps["src"] }) {
   const [open, setOpen] = useState(false);
 
   return (
@@ -22,7 +26,12 @@ export function ZoomableImage({ className, ...props }: ImageProps) {
           onClick={() => setOpen(false)}
           className="fixed inset-0 z-50 flex cursor-zoom-out items-center justify-center bg-black/80 p-6"
         >
-          <Image {...props} className="max-h-full max-w-full rounded-xl object-contain" />
+          <Image
+            {...props}
+            src={fullSizeSrc ?? props.src}
+            sizes={fullSizeSrc ? "100vw" : props.sizes}
+            className="max-h-full max-w-full rounded-xl object-contain"
+          />
         </div>
       )}
     </>

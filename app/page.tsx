@@ -108,21 +108,21 @@ export default function Home() {
             <p className="text-sm text-gray-500 dark:text-gray-400">Сложные пользовательские сценарии, информационная архитектура, продуктовые эксперименты.</p>
           </div>
         </div>
-        <div className="mt-3 flex items-start gap-3">
+        <div className="mt-6 flex items-start gap-3">
           <Image src="/svg/design-systems.svg" alt="" width={28} height={28} className="shrink-0 dark:invert" />
           <div>
             <h3>Design-systems</h3>
             <p className="text-sm text-gray-500 dark:text-gray-400">Архитектура, токены, компоненты, темизация, связь Figma ↔ code.</p>
           </div>
         </div>
-        <div className="mt-3 flex items-start gap-3">
+        <div className="mt-6 flex items-start gap-3">
           <Image src="/svg/leadership.svg" alt="" width={28} height={28} className="shrink-0 dark:invert" />
           <div>
             <h3>Design leadership</h3>
             <p className="text-sm text-gray-500 dark:text-gray-400">Команды, найм, развитие дизайнеров, процессы, design quality.</p>
           </div>
         </div>
-        <div className="mt-3 flex items-start gap-3">
+        <div className="mt-6 flex items-start gap-3">
           <Image src="/svg/strategy.svg" alt="" width={28} height={28} className="shrink-0 dark:invert" />
           <div>
             <h3>Design strategy</h3>
