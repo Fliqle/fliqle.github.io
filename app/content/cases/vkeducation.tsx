@@ -1,9 +1,9 @@
 import { ButtonS } from "@/app/components/button-s";
-import { ProjectBanner } from "@/app/project-banner";
-import { ZoomableImage } from "@/app/zoomable-image";
+import { ProjectBanner } from "@/app/components/project-banner";
+import { ZoomableImage } from "@/app/components/zoomable-image";
 import vkEducationBanner from "@/public/projects/inside/Education/DN-109.webp";
 import vkEducationFigma from "@/public/projects/inside/Education/figma-education.webp";
-import type { ProjectCaseTranslations } from "@/app/project-case";
+import type { ProjectCaseTranslations } from "@/app/components/project-case";
 
 export const project = {
   ru: {

@@ -1,7 +1,7 @@
 import { ButtonS } from "@/app/components/button-s";
-import { ProjectBanner } from "@/app/project-banner";
-import { ProjectLinks } from "@/app/project-links";
-import { ZoomableImage } from "@/app/zoomable-image";
+import { ProjectBanner } from "@/app/components/project-banner";
+import { ProjectLinks } from "@/app/components/project-links";
+import { ZoomableImage } from "@/app/components/zoomable-image";
 import paradigmBanner from "@/public/projects/paradigm2.webp";
 import paradigm1 from "@/public/projects/inside/paradigm/paradigm1.webp";
 import paradigm2 from "@/public/projects/inside/paradigm/paradigm2.webp";
@@ -9,7 +9,7 @@ import paradigm3 from "@/public/projects/inside/paradigm/paradigm3.webp";
 import paradigm4 from "@/public/projects/inside/paradigm/paradigm4.webp";
 import paradigm5 from "@/public/projects/inside/paradigm/paradigm5.webp";
 import paradigm6 from "@/public/projects/inside/paradigm/paradigm6.webp";
-import type { ProjectCaseTranslations } from "@/app/project-case";
+import type { ProjectCaseTranslations } from "@/app/components/project-case";
 
 export const project = {
   ru: {

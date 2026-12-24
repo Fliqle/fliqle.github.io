@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { useHoverSound } from "./hooks/useHoverSound";
+import { useHoverSound } from "../hooks/useHoverSound";
 
 /**
  * Глобальный "слушатель" нажатий: играет звук в момент НАЖАТИЯ на

@@ -1,11 +1,11 @@
 import { ButtonS } from "@/app/components/button-s";
-import { ProjectBanner } from "@/app/project-banner";
-import { ZoomableImage } from "@/app/zoomable-image";
+import { ProjectBanner } from "@/app/components/project-banner";
+import { ZoomableImage } from "@/app/components/zoomable-image";
 import ladogaMain from "@/public/projects/inside/Ladoga/main.webp";
 import ladogaComponents from "@/public/projects/inside/Ladoga/components.webp";
 import ladogaVariables from "@/public/projects/inside/Ladoga/variables.webp";
 import ladogaButton from "@/public/projects/inside/Ladoga/button.webp";
-import type { ProjectCaseTranslations } from "@/app/project-case";
+import type { ProjectCaseTranslations } from "@/app/components/project-case";
 
 export const project = {
   ru: {

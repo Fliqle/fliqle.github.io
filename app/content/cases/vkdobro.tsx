@@ -1,13 +1,13 @@
 import Link from "next/link";
 import { ButtonS } from "@/app/components/button-s";
-import { ProjectBanner } from "@/app/project-banner";
-import { ZoomableImage } from "@/app/zoomable-image";
+import { ProjectBanner } from "@/app/components/project-banner";
+import { ZoomableImage } from "@/app/components/zoomable-image";
 import dobrobanner from "@/public/projects/inside/dobro/vkdobro1.webp";
 import dobroold from "@/public/projects/inside/dobro/vkdobro2.webp";
 import dobronew from "@/public/projects/inside/dobro/vkdobro3.webp";
 import dobrominiapp from "@/public/projects/inside/dobro/vkdobro4.webp";
 import dobrods from "@/public/projects/inside/dobro/vkdobro5.webp";
-import type { ProjectCaseTranslations } from "@/app/project-case";
+import type { ProjectCaseTranslations } from "@/app/components/project-case";
 
 export const project = {
   ru: {

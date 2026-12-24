@@ -1,7 +1,7 @@
 import { ButtonS } from "@/app/components/button-s";
-import { ProjectBanner } from "@/app/project-banner";
-import { ZoomableImage } from "@/app/zoomable-image";
-import { ProjectLinks } from "@/app/project-links";
+import { ProjectBanner } from "@/app/components/project-banner";
+import { ZoomableImage } from "@/app/components/zoomable-image";
+import { ProjectLinks } from "@/app/components/project-links";
 import mailBanner from "@/public/Mail.png";
 import productImage from "@/public/projects/inside/mail/mail-case-product.webp";
 import productFullSize from "@/public/projects/inside/mail/mail-case-product-full.webp";
@@ -11,7 +11,7 @@ import startPageImage from "@/public/projects/inside/mail/mail-case-start-page.w
 import startPageFullSize from "@/public/projects/inside/mail/mail-case-start-page-full.webp";
 import webNavigationImage from "@/public/projects/inside/mail/mail-case-web-navigation.webp";
 import webNavigationFullSize from "@/public/projects/inside/mail/mail-case-web-navigation-full.webp";
-import type { ProjectCaseTranslations } from "@/app/project-case";
+import type { ProjectCaseTranslations } from "@/app/components/project-case";
 
 export const project = {
   ru: {

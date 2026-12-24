@@ -1,4 +1,4 @@
-import { ProjectGrid } from "./project-grid";
+import { ProjectGrid } from "@/app/components/project-grid";
 import { getProjects } from "./content/projects";
 import Image from "next/image";
 

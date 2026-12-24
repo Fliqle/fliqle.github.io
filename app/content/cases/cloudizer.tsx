@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { ButtonS } from "@/app/components/button-s";
-import { ProjectBanner } from "@/app/project-banner";
+import { ProjectBanner } from "@/app/components/project-banner";
 import cloudizerBanner from "@/public/projects/inside/Cloudizer1.webp";
-import type { ProjectCaseTranslations } from "@/app/project-case";
+import type { ProjectCaseTranslations } from "@/app/components/project-case";
 
 export const project = {
   ru: {

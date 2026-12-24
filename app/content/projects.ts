@@ -1,4 +1,4 @@
-import type { Project } from "../project-grid";
+import type { Project } from "../components/project-grid";
 
 type Locale = "ru" | "en";
 type ProjectText = Pick<Project, "title" | "description">;

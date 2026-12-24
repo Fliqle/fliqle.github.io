@@ -1,13 +1,13 @@
 import Link from "next/link";
 import { ButtonS } from "@/app/components/button-s";
-import { ProjectBanner } from "@/app/project-banner";
-import { ProjectLinks } from "@/app/project-links";
-import { ZoomableImage } from "@/app/zoomable-image";
+import { ProjectBanner } from "@/app/components/project-banner";
+import { ProjectLinks } from "@/app/components/project-links";
+import { ZoomableImage } from "@/app/components/zoomable-image";
 import vkuiBanner from "@/public/projects/vkui2.webp";
 import vkui1 from "@/public/projects/inside/vkui/vkui1.webp";
 import vkui2 from "@/public/projects/inside/vkui/vkui2.webp";
 import vkui3 from "@/public/projects/inside/vkui/vkui3.webp";
-import type { ProjectCaseTranslations } from "@/app/project-case";
+import type { ProjectCaseTranslations } from "@/app/components/project-case";
 
 export const project = {
   ru: {

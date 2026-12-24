@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import "./globals.css";
-import { SiteHeader } from "./site-header";
-import { GlobalHoverSound } from "./global-hover-sound";
-import { YandexMetrika } from "./yandex-metrika";
+import { SiteHeader } from "@/app/components/site-header";
+import { GlobalHoverSound } from "@/app/components/global-hover-sound";
+import { YandexMetrika } from "@/app/components/yandex-metrika";
 
 const GA_MEASUREMENT_ID = "G-33J2P6HKXG";
 

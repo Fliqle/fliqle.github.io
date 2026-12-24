@@ -1,11 +1,11 @@
 import { ButtonS } from "@/app/components/button-s";
-import { ProjectBanner } from "@/app/project-banner";
+import { ProjectBanner } from "@/app/components/project-banner";
 import RDCbanner from "@/public/projects/inside/rdc/eUDrPv_L4LMGvDPzFp2CTBctUZbNen1w-XeS_hvcyy7q2NN1Dydem0BlroM8hfHje01dZE1tMTp9yOk8fqJRiYkp.webp";
 import rdc1 from "@/public/projects/inside/rdc/Slide 4.webp";
 import rdc2 from "@/public/projects/inside/rdc/Slide 5.webp";
 import rdc3 from "@/public/projects/inside/rdc/Slide 6.webp";
-import { ZoomableImage } from "@/app/zoomable-image";
-import type { ProjectCaseTranslations } from "@/app/project-case";
+import { ZoomableImage } from "@/app/components/zoomable-image";
+import type { ProjectCaseTranslations } from "@/app/components/project-case";
 
 export const project = {
   ru: {

@@ -1,4 +1,4 @@
-import { getExperience } from "./content/experience";
+import { getExperience } from "../content/experience";
 import { ZoomableImage } from "./zoomable-image";
 
 export function ExperienceList({ locale }: { locale: Parameters<typeof getExperience>[0] }) {

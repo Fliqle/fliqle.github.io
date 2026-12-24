@@ -1,5 +1,5 @@
 import { project } from "@/app/content/cases/paradigm";
-import { ProjectCase } from "@/app/project-case";
+import { ProjectCase } from "@/app/components/project-case";
 
 export const metadata = project.en.metadata;
 

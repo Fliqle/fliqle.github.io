@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { ProjectGrid } from "../project-grid";
+import { ProjectGrid } from "@/app/components/project-grid";
 import { getProjects } from "../content/projects";
 
 const title = "Valera Sirotkin — Designer and Art Director";

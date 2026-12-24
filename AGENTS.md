@@ -6,13 +6,13 @@
 
 | Задача | Где смотреть |
 | --- | --- |
-| Главная и каталог проектов | `app/page.tsx`, `app/en/page.tsx`; каталог RU/EN в `app/content/projects.ts`; карточки и hover-превью в `app/project-grid.tsx` |
+| Главная и каталог проектов | `app/page.tsx`, `app/en/page.tsx`; каталог RU/EN в `app/content/projects.ts`; карточки и hover-превью в `app/components/project-grid.tsx` |
 | Опыт работы и публикации | `app/{about,materials}/page.tsx` и соответствующие страницы в `app/en/`; данные в `app/content/experience.ts` и `app/content/publications.ts` |
-| Кейс проекта | Контент RU/EN в `app/content/cases/<slug>.tsx`; общий шаблон в `app/project-case.tsx`; маршруты в `app/projects/` и `app/en/projects/` |
-| Шапка, навигация, CV | `app/site-header.tsx`, эффект ссылки в `app/plucked-link.tsx`, PDF в `public/` |
-| Общий layout, метаданные, аналитика | `app/layout.tsx`, `app/yandex-metrika.tsx` |
+| Кейс проекта | Контент RU/EN в `app/content/cases/<slug>.tsx`; общий шаблон в `app/components/project-case.tsx`; маршруты в `app/projects/` и `app/en/projects/` |
+| Шапка, навигация, CV | `app/components/site-header.tsx`, эффект ссылки в `app/components/plucked-link.tsx`, PDF в `public/` |
+| Общий layout, метаданные, аналитика | `app/layout.tsx`, `app/components/yandex-metrika.tsx` |
 | Дизайн-токены, Geist, темы, типографика | `app/globals.css` (`:root`, `@theme`, `prefers-color-scheme`); шрифты в `public/fonts/` |
-| Оглавление, обложки, ссылки и просмотр фото | `app/article-nav.tsx`, `app/project-banner.tsx`, `app/project-links.tsx`, `app/zoomable-image.tsx` (PhotoSwipe) |
+| Оглавление, обложки, ссылки и просмотр фото | `app/components/article-nav.tsx`, `app/components/project-banner.tsx`, `app/components/project-links.tsx`, `app/components/zoomable-image.tsx` (PhotoSwipe) |
 | Ресурсы проектов | `public/projects/`: `inside/` — иллюстрации кейсов, `logos/` — SVG карточек, `Preview/` — hover-превью; иконки главной в `public/svg/` |
 
 ## Как выполнять задачи

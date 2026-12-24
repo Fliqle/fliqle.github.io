@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ExperienceList } from "@/app/experience-list";
+import { ExperienceList } from "@/app/components/experience-list";
 import { ButtonS } from "@/app/components/button-s";
 
 export const metadata: Metadata = {
