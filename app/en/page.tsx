@@ -30,7 +30,7 @@ const projects = [
     title: "Mail",
     dates: "2019–2026",
     description: "Worked on Mail's key user scenarios and led a team of designers",
-    image: "/projects/mail.png",
+    logo: "/projects/logos/Mail.svg",
     previews: [
       "/projects/Preview/mail-preview1.webp",
       "/projects/Preview/mail-preview2.webp",
@@ -41,7 +41,7 @@ const projects = [
     title: "Paradigm Design System",
     dates: "2019–2026",
     description: "From a component library to token architecture, processes, and the team that maintains the system.",
-    image: "/projects/paradigm.png",
+    logo: "/projects/logos/paradigm.svg",
     previews: [
       "/projects/Preview/paradigm-preview1.webp",
       "/projects/Preview/paradigm-preview2.webp",
@@ -52,7 +52,7 @@ const projects = [
     title: "VKUI Design System",
     dates: "2021–2024",
     description: "Designed the token architecture and took part in merging Paradigm and VKUI into a shared systemic foundation for VK's products.",
-    image: "/projects/vkui.png",
+    logo: "/projects/logos/vkui.svg",
     previews: [
       "/projects/Preview/vkui-preview1.webp",
       "/projects/Preview/vkui-preview2.webp",
@@ -63,7 +63,7 @@ const projects = [
     title: "VK Dobro",
     dates: "2022–2023",
     description: "VK's charity platform. Helped with the rebrand and the migration to the shared design system.",
-    image: "/projects/vkdobro.png",
+    logo: "/projects/logos/vkdobro.svg",
     previews: [
       "/projects/Preview/dobro-preview1.webp",
       "/projects/Preview/dobro-preview2.webp",
@@ -74,7 +74,7 @@ const projects = [
     title: "Russian Design Cup",
     dates: "2021–2026",
     description: "The largest design competition in Russia.",
-    image: "/projects/rdc.png",
+    logo: "/projects/logos/rdc.svg",
     previews: [
       "/projects/Preview/rdc-preview1.webp",
       "/projects/Preview/rdc-preview2.webp",
@@ -85,7 +85,7 @@ const projects = [
     title: "VK Education",
     dates: "2021–2026",
     description: "Lectures on interface design fundamentals and Figma practice.",
-    image: "/projects/vkeducation.png",
+    logo: "/projects/logos/vkeducation.svg",
     previews: [
       "/projects/Preview/edu-preview1.webp",
       "/projects/Preview/edu-preview2.webp",
@@ -96,7 +96,7 @@ const projects = [
     title: "Cloudizer",
     dates: "2026",
     description: "Personal project — a browser extension that turns Mail Cloud into a Pinterest-like feed.",
-    image: "/projects/cloudizer.png",
+    logo: "/projects/logos/cloudizer.svg",
     previews: [
       "/projects/Preview/cloudizer-preview1.webp",
       "/projects/Preview/cloudizer-preview2.webp",
@@ -107,7 +107,7 @@ const projects = [
     title: "Ladoga UI",
     dates: "2025",
     description: "A joint project with the VKUI team to build a foundational design system.",
-    image: "/projects/ladoga.png",
+    logo: "/projects/logos/ladoga.svg",
     previews: [
       "/projects/Preview/ladoga-preview1.webp",
       "/projects/Preview/ladoga-preview2.webp",

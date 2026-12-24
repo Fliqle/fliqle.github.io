@@ -7,7 +7,7 @@ const projects = [
     title: "Почта Mail",
     dates: "2019–2026",
     description: "Работал над ключевыми пользовательскими сценариями Почты и руководил командой дизайнеров",
-    image: "/projects/mail.png",
+    logo: "/projects/logos/Mail.svg",
     previews: [
       "/projects/Preview/mail-preview1.webp",
       "/projects/Preview/mail-preview2.webp",
@@ -18,7 +18,7 @@ const projects = [
     title: "Дизайн-система Paradigm",
     dates: "2019–2026",
     description: "От библиотеки компонентов до архитектуры токенов, процессов и команды, которая поддерживает систему.",
-    image: "/projects/paradigm.png",
+    logo: "/projects/logos/paradigm.svg",
     previews: [
       "/projects/Preview/paradigm-preview1.webp",
       "/projects/Preview/paradigm-preview2.webp",
@@ -29,7 +29,7 @@ const projects = [
     title: "Дизайн-система VKUI",
     dates: "2021–2024",
     description: "Спроектировал архитектуру токенов и участвовал в объединении Paradigm и VKUI в общий системный фундамент для продуктов VK.",
-    image: "/projects/vkui.png",
+    logo: "/projects/logos/vkui.svg",
     previews: [
       "/projects/Preview/vkui-preview1.webp",
       "/projects/Preview/vkui-preview2.webp",
@@ -40,7 +40,7 @@ const projects = [
     title: "VK Добро",
     dates: "2022–2023",
     description: "Благотворительный проект VK. Помогал с ребрендингом проекта и переводом на общую дизайн-систему",
-    image: "/projects/vkdobro.png",
+    logo: "/projects/logos/vkdobro.svg",
     previews: [
       "/projects/Preview/dobro-preview1.webp",
       "/projects/Preview/dobro-preview2.webp",
@@ -51,7 +51,7 @@ const projects = [
     title: "Russian Design Cup",
     dates: "2021–2026",
     description: "Самый масштабный конкурс для дизайнеров в России",
-    image: "/projects/rdc.png",
+    logo: "/projects/logos/rdc.svg",
     previews: [
       "/projects/Preview/rdc-preview1.webp",
       "/projects/Preview/rdc-preview2.webp",
@@ -62,7 +62,7 @@ const projects = [
     title: "VK Education",
     dates: "2021–2026",
     description: "Лекции по основам дизайна интерфейсов и практика по Figma",
-    image: "/projects/vkeducation.png",
+    logo: "/projects/logos/vkeducation.svg",
     previews: [
       "/projects/Preview/edu-preview1.webp",
       "/projects/Preview/edu-preview2.webp",
@@ -73,7 +73,7 @@ const projects = [
     title: "Cloudizer",
     dates: "2026",
     description: "Личный проект — приложение для браузера, которое делает из Облака Mail аналог Pinterest",
-    image: "/projects/cloudizer.png",
+    logo: "/projects/logos/cloudizer.svg",
     previews: [
       "/projects/Preview/cloudizer-preview1.webp",
       "/projects/Preview/cloudizer-preview2.webp",
@@ -84,7 +84,7 @@ const projects = [
     title: "Ladoga UI",
     dates: "2025",
     description: "Совместный проект с командой VKUI по созданию базовой дизайн-системы",
-    image: "/projects/ladoga.png",
+    logo: "/projects/logos/ladoga.svg",
     previews: [
       "/projects/Preview/ladoga-preview1.webp",
       "/projects/Preview/ladoga-preview2.webp",

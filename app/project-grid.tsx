@@ -8,7 +8,7 @@ export type Project = {
   href: string;
   title: string;
   description: string;
-  image: string;
+  logo: string;
   previews: string[];
 };
 
@@ -90,11 +90,11 @@ export function ProjectGrid({ projects }: { projects: Project[] }) {
 
             <div className="flex h-44 items-center justify-center">
               <Image
-                src={project.image}
+                src={project.logo}
                 alt=""
-                width={360}
-                height={192}
-                className="aspect-[360/192] w-3/5 rounded-lg object-cover"
+                width={148}
+                height={76}
+                className="h-[76px] w-auto max-w-full object-contain dark:invert"
               />
             </div>
             <div>
