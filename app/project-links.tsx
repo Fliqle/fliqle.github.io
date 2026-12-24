@@ -6,7 +6,7 @@ export type ProjectLink = {
 
 export function ProjectLinks({ links }: { links: ProjectLink[] }) {
   return (
-    <div className="mt-6 mb-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
+    <div className={`mt-6 mb-6 grid grid-cols-1 gap-3 ${links.length > 1 ? "sm:grid-cols-2" : ""}`}>
       {links.map((link) => (
         <a
           key={link.title}
